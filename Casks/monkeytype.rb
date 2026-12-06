@@ -1,6 +1,6 @@
 cask "monkeytype" do
-  version "0.4.0"
-  sha256 "4eff6ca551b4b6b4b5d70d06996f4e1db633cfa11f6a9f7a5ee0d16c0ccdcb73"
+  version "0.4.1"
+  sha256 "ba100ddad459f5e2080d0c2286789c56b0610c4230899226ce1a4d79877e9d6b"
 
   url "https://github.com/sanjayb-28/monkeytype/releases/download/desktop-v#{version}/Monkeytype-#{version}-arm64.dmg"
   name "Monkeytype"
